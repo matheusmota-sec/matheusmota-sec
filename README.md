@@ -19,4 +19,3 @@ Olá! Me chamo Matheus Mota, tenho 20 anos, sou de São Paulo - SP e atualmente 
 Construir carreira como Analista de Dados em Cibersegurança.
 
 
-[https://www.linkedin.com/in/matheus-mota-0b75733b1?utm_source=share_via&utm_content=profile&utm_medium=member_android]
